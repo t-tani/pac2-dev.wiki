@@ -17,7 +17,7 @@ from triggers import *
 from actions import *
 ```
 
-### 2. Instantiate a Flow
+### 2. Init the Flow
 
 Create an instance to manage the flow.
 
@@ -39,7 +39,7 @@ connections.add_connection("shared-flowmanagemen-282bc0cf-2475-4655-8262-a6938ff
 In the example below, a scheduled trigger is set up to execute once every day.
 
 ```py
-trigger = RecurrenceTrigger("reccurence")
+trigger = RecurrenceTrigger("recurrence")
 trigger.set_schedule("Day", 1)
 flow.set_trigger(trigger)  # Setting the Trigger to the Flow
 ```
